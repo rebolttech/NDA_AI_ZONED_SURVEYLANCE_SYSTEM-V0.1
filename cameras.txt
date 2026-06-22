@@ -1,0 +1,9 @@
+# Format: NODE_IP->STREAM_URL=ZONE_NAME
+# Use 0 or 1 for local physical webcams, and full rtsp/udp routes for network nodes.
+192.168.137.10->0=SEC_ALPHA
+192.168.137.10->1=SEC_BRAVO
+192.168.137.24->rtsp://admin:admin12345@192.168.1.108:554/cam/realmonitor?channel=1&subtype=1=HQ_CENTRAL
+192.168.137.24->1=SEC_CHALIE
+192.168.137.85->udp://@239.0.0.1:1234=FRONT_LINE_UDP
+192.168.137.44->1=SEC_CHALIE
+
